@@ -1,0 +1,53 @@
+# Welcome to the SSOClient wiki!
+
+## Overview
+
+Aplikasi berbasis web sebagai client untuk menggunakan service SSO Node dari platform Gov 2.0 Indonesia
+
+## Requirements
+
+* Min PHP 5 
+* Internet Domain Name / Subdomain
+* SSL
+
+## Installation
+
+https://github.com/wibisastro/SSOClient.git
+
+## Manifest
+
+* gov2login.php
+* gov2model.php
+* gov2view.php
+* guest.php
+* index.php
+* js
+* * iframeResizer.min.js
+* login.php
+* member.php
+* xml
+* * gov2member.xml
+
+## Authentication
+
+
+
+##  Authorization
+
+Otorisasi dilakukan dengan menambahkan record pada file XML:
+
+> /xml/gov2member.xml
+
+Terdapat tiga 4 level access-control
+
+* `public`: tidak dibutuhkan otentikasi (login)
+* `guest`: butuh otentikasi
+* `member`: butuh otentikasi dan terdaftar pada file XML gov2member.xml
+* `webmaster`: bypass semua privilege
+
+Cara menggunakan sisipkan baris di bawah ini pada awal script:
+
+> 1. require("gov2model.php");
+> 1. $gov2=new gov2model;
+> 1. #--- ganti "member" dengan level yang diinginkan
+> 1. $gov2->authorize("`member`");
