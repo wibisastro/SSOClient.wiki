@@ -30,7 +30,11 @@ https://github.com/wibisastro/SSOClient.git
 
 ## Authentication
 
-
+1. email sebagai login
+1. password
+1. otentikasi oleh sso server
+1. jika benar diberi session
+1. jika salah diberi alert
 
 ##  Authorization
 
