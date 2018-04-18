@@ -2,7 +2,7 @@
 
 ## Overview
 
-Aplikasi berbasis web sebagai client untuk menggunakan service SSO Node dari platform Gov 2.0 Indonesia
+Portal web yang tidak ingin membangun atau mengelola login system sendiri dapat menggunakan SSO Client ini untuk memanfaatkan platform SSO Node dari platform Gov 2.0 Indonesia
 
 ## Requirements
 
